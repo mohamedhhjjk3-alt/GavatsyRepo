@@ -1,0 +1,9 @@
+{
+  "files": ["tsconfig.node.json", "tsconfig.web.json"],
+  "compilerOptions": {
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  }
+}
